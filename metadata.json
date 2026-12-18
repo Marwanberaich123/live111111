@@ -1,0 +1,6 @@
+{
+  "name": "سباق الدول",
+  "description": "لعبة سباق تفاعلية لبثوث تيكتوك حيث تتسابق الدول العربية على مسارات متوازية بدفع من هدايا المشاهدين.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
